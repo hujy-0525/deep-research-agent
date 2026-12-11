@@ -4,7 +4,7 @@
 
 它不是为了替代 ChatGPT、Codex 或豆包，而是验证如何把一次性的深度研究能力产品化：将复杂课题拆成任务，执行联网检索，沉淀带来源的研究笔记，检查证据缺口，最终生成可回溯报告。
 
-[在线作品集](https://jiayu-deep-research-portfolio.hujy-0525.chatgpt.site) · [公开演示工作台](https://jiayu-deep-research-portfolio.hujy-0525.chatgpt.site/demo)
+[在线作品集](https://hujy-0525.github.io/deep-research-portfolio/) · [公开演示工作台](https://hujy-0525.github.io/deep-research-portfolio/demo.html)
 
 ## 为什么做这个项目
 
